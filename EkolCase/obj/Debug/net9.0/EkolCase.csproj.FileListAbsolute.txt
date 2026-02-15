@@ -1,0 +1,14 @@
+/Users/diren/test/EkolCase/bin/Debug/net9.0/EkolCase
+/Users/diren/test/EkolCase/bin/Debug/net9.0/EkolCase.deps.json
+/Users/diren/test/EkolCase/bin/Debug/net9.0/EkolCase.runtimeconfig.json
+/Users/diren/test/EkolCase/bin/Debug/net9.0/EkolCase.dll
+/Users/diren/test/EkolCase/bin/Debug/net9.0/EkolCase.pdb
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.AssemblyInfoInputs.cache
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.AssemblyInfo.cs
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.csproj.CoreCompileInputs.cache
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.dll
+/Users/diren/test/EkolCase/obj/Debug/net9.0/refint/EkolCase.dll
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.pdb
+/Users/diren/test/EkolCase/obj/Debug/net9.0/EkolCase.genruntimeconfig.cache
+/Users/diren/test/EkolCase/obj/Debug/net9.0/ref/EkolCase.dll
